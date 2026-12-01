@@ -6,8 +6,8 @@
 class Argus < Formula
   desc "Pre-flight dependency validator and local typosquatting package scanner"
   homepage "https://github.com/bonjoski/argus"
-  url "https://github.com/bonjoski/argus/archive/refs/tags/v0.11.7.tar.gz"
-  sha256 "74d2287bf9c498089e659222f956f33e1c0a8911b17132a135292a88ef835a8e"
+  url "https://github.com/bonjoski/argus/archive/refs/tags/v0.11.8.tar.gz"
+  sha256 "3721bf05e076a54143ab273ab81bca61e6e8cde5f50419f45b6f94dc9a5faa0d"
   license "Apache-2.0"
   head "https://github.com/bonjoski/argus.git", branch: "main"
 

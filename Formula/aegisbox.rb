@@ -4,8 +4,8 @@
 class Aegisbox < Formula
   desc "Unbreakable AI Execution Sandbox & Adversarial Range Engine"
   homepage "https://github.com/bonjoski/aegisbox"
-  url "https://github.com/bonjoski/aegisbox/archive/refs/tags/v0.8.3.tar.gz"
-  sha256 "268a6d25809521090c67fd9d27376bed498dece9fa5282a32dbb2f8eb090aa50"
+  url "https://github.com/bonjoski/aegisbox/archive/refs/tags/v0.8.4.tar.gz"
+  sha256 "f2acdfd0eb725f6caebeb47aee9e2f0424afcdac5f5fe68a4d9ee889d79ddbb0"
   license "Apache-2.0"
   head "https://github.com/bonjoski/aegisbox.git", branch: "main"
 
