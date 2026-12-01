@@ -6,8 +6,8 @@
 class Coppermind < Formula
   desc "Local-first AI memory system for coding agents"
   homepage "https://github.com/bonjoski/coppermind"
-  url "https://github.com/bonjoski/coppermind/archive/refs/tags/v0.9.5.tar.gz"
-  sha256 "66bc1fba038b8cbd678c4954c0e576ad97690e42813e03cdd804c8d87fd28756"
+  url "https://github.com/bonjoski/coppermind/archive/refs/tags/v0.10.0.tar.gz"
+  sha256 "c1978dc99b756265d861fa4a13c98f224c477040ef314a478e63d6b9100ba9d2"
   license "Apache-2.0"
   head "https://github.com/bonjoski/coppermind.git", branch: "main"
 
@@ -24,7 +24,7 @@ class Coppermind < Formula
       To start the native Model Context Protocol (MCP) server:
         coppermind mcp
 
-      To run the 10-pillar diagnostic inspection:
+      To run the unified vault diagnostic inspection:
         coppermind doctor
 
       To manage isolated project vaults:
