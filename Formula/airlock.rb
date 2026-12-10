@@ -6,8 +6,8 @@
 class Airlock < Formula
   desc "Zero-trust workstation sandbox for untrusted package installs & agentic loops"
   homepage "https://github.com/bonjoski/airlock"
-  url "https://github.com/bonjoski/airlock/archive/refs/tags/v0.13.4.tar.gz"
-  sha256 "1d942e32c2ae2d8f395f1416e4ca5790485fc8c51b0ae20d0db7cbaec64b5104"
+  url "https://github.com/bonjoski/airlock/archive/refs/tags/v0.13.5.tar.gz"
+  sha256 "1bd8f47738afb5618ad987d634c37b3d6bdf2221cc049b2a5ceab82ca00a2004"
   license "MIT"
   head "https://github.com/bonjoski/airlock.git", branch: "main"
 

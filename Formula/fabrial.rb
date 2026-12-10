@@ -6,8 +6,8 @@
 class Fabrial < Formula
   desc "Sovereign AI agent security fabric orchestrating the bonjoski security toolchain"
   homepage "https://github.com/bonjoski/fabrial"
-  url "https://github.com/bonjoski/fabrial/archive/refs/tags/v0.7.13.tar.gz"
-  sha256 "3e5ff9074de11e914d1343573d52e4c4ae9d83627b4c1a23de17bb78dc57713b"
+  url "https://github.com/bonjoski/fabrial/archive/refs/tags/v0.8.0.tar.gz"
+  sha256 "391266c7c081f6fd620f04b4961fca1b2b64d197102fd3ce49f5300ff5a3cf10"
   license "Apache-2.0"
   head "https://github.com/bonjoski/fabrial.git", branch: "main"
 
