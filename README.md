@@ -10,6 +10,7 @@ This tap provides formulas for:
 - **[Fabrial](https://github.com/bonjoski/fabrial)** – Sovereign AI agent security fabric unifying Airlock, Locksmith, Aegisbox, and Argus (`fabrial init`, `fabrial check --diff`).
 - **[Aegisbox](https://github.com/bonjoski/aegisbox)** – MicroVM confinement hypervisor, desktop cockpit, and adversarial range engine.
 - **[Airlock](https://github.com/bonjoski/airlock)** – Zero-trust workstation sandbox for untrusted package installs & agentic AI loops.
+- **[Ardent](https://github.com/bonjoski/ardent)** – Local sovereign model and prompt coding-task A/B evaluation harness on Aegisbox & Airlock.
 - **[Argus](https://github.com/bonjoski/argus)** – Pre-flight dependency validator and local typosquatting package scanner.
 - **[Bomhound](https://github.com/bonjoski/bomhound)** – High-performance SBOM copyright & legal provenance enrichment engine.
 - **[Coppermind](https://github.com/bonjoski/coppermind)** – Local-first AI memory system and security mentor capsule engine for coding agents.
@@ -62,6 +63,7 @@ Install Fabrial (or individual tools):
 brew install bonjoski/tap/fabrial
 brew install bonjoski/tap/aegisbox
 brew install bonjoski/tap/airlock
+brew install bonjoski/tap/ardent
 brew install bonjoski/tap/argus
 brew install bonjoski/tap/conjoiner
 brew install bonjoski/tap/soulcaster
