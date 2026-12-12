@@ -6,8 +6,8 @@
 class Soulcaster < Formula
   desc "Sovereign compiler wrapper and in-toto provenance attestation engine"
   homepage "https://github.com/bonjoski/soulcaster"
-  url "https://github.com/bonjoski/soulcaster/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "bb2d913a7dd900630d0e69c932f23146f444a42f2c748371ba84eeed237fcecc"
+  url "https://github.com/bonjoski/soulcaster/archive/refs/tags/v0.5.1.tar.gz"
+  sha256 "2f7282134e6abb44597cd40c4ed53ae3ccd89770c623bbeba8222641e91f9ddf"
   license "Apache-2.0"
   head "https://github.com/bonjoski/soulcaster.git", branch: "main"
 
