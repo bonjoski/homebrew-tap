@@ -6,8 +6,8 @@
 class Shadesmar < Formula
   desc "Interactive multi-layer Go feature and security explorer"
   homepage "https://github.com/bonjoski/shadesmar"
-  url "https://github.com/bonjoski/shadesmar/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "190f130b072849f28a515a67299f01a54cb37e63dfeec4fa8e274f030aaa6985"
+  url "https://github.com/bonjoski/shadesmar/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "6a33c89549d7978f74a95b9362d4c4af0e5179791863e490d1a58b740127235c"
   license "Apache-2.0"
   head "https://github.com/bonjoski/shadesmar.git", branch: "main"
 
