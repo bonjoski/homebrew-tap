@@ -19,6 +19,7 @@ This tap provides formulas for:
 - **[Tinmind](https://github.com/bonjoski/tinmind)** – Sovereign local PTY flight recorder and deterministic Safe-ANSI TTY replay for coding agents.
 - **[Oathgate](https://github.com/bonjoski/oathgate)** – Instant Copy-on-Write time-travel workspace checkpoints (`clonefile(2)` / `FICLONE`) for coding agents.
 - **[Shadesmar](https://github.com/bonjoski/shadesmar)** – Interactive multi-layer Go feature & security explorer (`127.0.0.1:0` UI, trust-boundary PR diffs, reverse blast radius).
+- **[Dustbringer](https://github.com/bonjoski/dustbringer)** – Interactive counterfactual security fuzzer and regression test synthesizer (`dustbringer check --diff main --emit-tests`).
 - **[Locksmith](https://github.com/bonjoski/locksmith)** – Secure macOS keychain-backed secrets manager with Touch ID / Apple Watch biometric authentication and desktop cockpit.
 
 ---
@@ -73,5 +74,6 @@ brew install bonjoski/tap/coppermind
 brew install bonjoski/tap/tinmind
 brew install bonjoski/tap/oathgate
 brew install bonjoski/tap/shadesmar
+brew install bonjoski/tap/dustbringer
 brew install bonjoski/tap/locksmith
 ```
