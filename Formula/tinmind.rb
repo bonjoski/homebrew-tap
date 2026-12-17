@@ -6,8 +6,8 @@
 class Tinmind < Formula
   desc "Sovereign local PTY flight recorder and deterministic TTY replay for AI agents"
   homepage "https://github.com/bonjoski/tinmind"
-  url "https://github.com/bonjoski/tinmind/archive/refs/tags/v0.2.2.tar.gz"
-  sha256 "274a3c522312e95792d0378fc62ca98b3a36be406f8fe0f4df2ec8b23e5093ab"
+  url "https://github.com/bonjoski/tinmind/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "fa8094eaf1443e053fc16c25f51baa307c7390f9c38daee498ec6be1f65d21c0"
   license "Apache-2.0"
   head "https://github.com/bonjoski/tinmind.git", branch: "main"
 
