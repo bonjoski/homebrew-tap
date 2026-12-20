@@ -6,8 +6,8 @@
 class Dustbringer < Formula
   desc "Interactive counterfactual security fuzzer and regression test synthesizer"
   homepage "https://github.com/bonjoski/dustbringer"
-  url "https://github.com/bonjoski/dustbringer/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "d872e606ed4be533ccd2644eb9372bcc476382f8212b8c7477747dd749066d63"
+  url "https://github.com/bonjoski/dustbringer/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "388bcb302a640c15f1af3803f158be4b24e71aae2825b4cf1737886623b7f917"
   license "Apache-2.0"
   head "https://github.com/bonjoski/dustbringer.git", branch: "main"
 

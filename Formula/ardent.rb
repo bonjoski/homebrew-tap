@@ -6,8 +6,8 @@
 class Ardent < Formula
   desc "Local sovereign model and prompt coding-task A/B evaluation harness"
   homepage "https://github.com/bonjoski/ardent"
-  url "https://github.com/bonjoski/ardent/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "7b23ab62a6866118cc1d8a677a7a6f1c34f81d90e668a831de31bf7a18e79e12"
+  url "https://github.com/bonjoski/ardent/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "58b78da45283f87482e9270b58bea843470e091c7bf5c19f73098ced6981e365"
   license "Apache-2.0"
   head "https://github.com/bonjoski/ardent.git", branch: "main"
 
