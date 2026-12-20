@@ -6,8 +6,8 @@
 class Oathgate < Formula
   desc "Instant Copy-on-Write time-travel workspace checkpoints for coding agents"
   homepage "https://github.com/bonjoski/oathgate"
-  url "https://github.com/bonjoski/oathgate/archive/refs/tags/v0.2.2.tar.gz"
-  sha256 "44f3692ff9bd02d3b312fa1203929d1eb71e11b0597452bf950d53fe17da947c"
+  url "https://github.com/bonjoski/oathgate/archive/refs/tags/v0.2.4.tar.gz"
+  sha256 "6306dcf99bd5085655318b04f2c8bc698ffbf70441cbd3b521ef49faf55edbda"
   license "Apache-2.0"
   head "https://github.com/bonjoski/oathgate.git", branch: "main"
 
