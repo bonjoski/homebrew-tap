@@ -6,8 +6,8 @@
 class Coppermind < Formula
   desc "Local-first AI memory system for coding agents"
   homepage "https://github.com/bonjoski/coppermind"
-  url "https://github.com/bonjoski/coppermind/archive/refs/tags/v0.14.4.tar.gz"
-  sha256 "2dff0528c01a878c22bea0be7b44c11d166038483a6fd9300b5b04e0e453bb10"
+  url "https://github.com/bonjoski/coppermind/archive/refs/tags/v0.15.1.tar.gz"
+  sha256 "251811272a8cad1514fa6d7d782b9b82c4accd911419a824bf5ad13ab9a1e8cc"
   license "Apache-2.0"
   head "https://github.com/bonjoski/coppermind.git", branch: "main"
 
