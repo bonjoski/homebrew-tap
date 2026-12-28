@@ -77,3 +77,25 @@ brew install bonjoski/tap/shadesmar
 brew install bonjoski/tap/dustbringer
 brew install bonjoski/tap/locksmith
 ```
+
+---
+
+## 🧪 Mid-RFC Local Testing (`--HEAD`)
+
+All 13 source-built formulas in this tap (`aegisbox`, `airlock`, `ardent`, `argus`, `bomhound`, `conjoiner`, `coppermind`, `dustbringer`, `fabrial`, `oathgate`, `shadesmar`, `soulcaster`, `tinmind`) declare `head "https://github.com/bonjoski/<repo>.git", branch: "main"` so unreleased `main` commits can be verified via Homebrew without copying ad-hoc binaries into `~/.local/bin` or `/usr/local/bin`:
+
+```bash
+# Upgrade an already-installed formula to the latest main commit
+brew upgrade --fetch-HEAD bonjoski/tap/<tool>
+
+# Or perform a fresh HEAD install
+brew install --HEAD bonjoski/tap/<tool>
+
+# Return to the latest tagged release
+brew reinstall bonjoski/tap/<tool>
+```
+
+> [!NOTE]
+> **Intentional `--HEAD` Exceptions:**
+> - **`locksmith`** remains bottle/release-binary-only to preserve macOS Secure Enclave / Touch ID codesigning entitlements.
+> - **`paved-road`** is a meta-formula with no upstream `--HEAD` repository.
