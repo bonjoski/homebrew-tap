@@ -6,8 +6,8 @@
 class Conjoiner < Formula
   desc "Deterministic tool gateway and RFC 9449 DPoP token library for AI agents"
   homepage "https://github.com/bonjoski/conjoiner"
-  url "https://github.com/bonjoski/conjoiner/archive/refs/tags/v0.5.3.tar.gz"
-  sha256 "ee7ff367ae17f925294e40b53064c9ee63c16833f8159679656d83a97e0ffe53"
+  url "https://github.com/bonjoski/conjoiner/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "95ddb3cfe3a298d9165354dc5d0de0b2a46865b582dbeb789d187decbd98c5ca"
   license "Apache-2.0"
   head "https://github.com/bonjoski/conjoiner.git", branch: "main"
 
