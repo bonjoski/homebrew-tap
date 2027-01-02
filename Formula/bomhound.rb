@@ -6,8 +6,8 @@
 class Bomhound < Formula
   desc "Enrich SBOMs with copyright, provenance, and legal attribution notices"
   homepage "https://github.com/bonjoski/bomhound"
-  url "https://github.com/bonjoski/bomhound/archive/refs/tags/v0.6.0.tar.gz"
-  sha256 "d5992efff4f9db76678da443c37ab335003f95c8f05c92d3b15f5ddc24a7fe6e"
+  url "https://github.com/bonjoski/bomhound/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "9435d6f1308bc4949f0effce85f1ee581039ae8aec6ff67eb65b112cf1127645"
   license "Apache-2.0"
   head "https://github.com/bonjoski/bomhound.git", branch: "main"
 
